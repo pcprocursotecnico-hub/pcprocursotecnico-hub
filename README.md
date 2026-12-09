@@ -40,7 +40,7 @@ Estou desenvolvendo a **Manverse**: um universo de leitura com site, aplicativo 
 
 ### Outros projetos em campo
 
-<a href="https://github.com/pcprocursotecnico-hub/Recanto-da-pizza---site2"><img src="./assets/recanto.svg" alt="Recanto da Pizza — website com interação temática" width="49%" /></a>
+<a href="https://mortinale.com.br/"><img src="./assets/recanto.svg" alt="Recanto da Pizza — website com interação temática" width="49%" /></a>
 <a href="https://github.com/pcprocursotecnico-hub/rankforge"><img src="./assets/rankforge.svg" alt="Rankforge — convites e ranking para comunidades no Telegram" width="49%" /></a>
 
 <br /><br />
